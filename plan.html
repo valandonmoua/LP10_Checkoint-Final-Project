@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan a visit | Hardwater Wisconsin</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header>
+        <div class="container">
+            <p class="brand">Hardwater Wisconsin</p>
+            <nav aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="lakes.html">Lakes</a>
+                <a href="gear.html">Gear</a>
+                <a href="safety.html">Ice safety</a>
+                <a href="plan.html" aria-current="page">Plan a visit</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" id="main" tabindex="-1">
+        <h1>Plan a visit</h1>
+        <p>Make a trip plan to screenshot before you head out. It stays on this page and clears when you reload.</p>
+        <form id="planner">
+            <fieldset>
+                <legend>Trip details</legend>
+                <label for="city">Lake</label>
+                <select id="city" name="city">
+                    <option>Lake Mendota</option>
+                    <option>Lake Monona</option>
+                    <option>Lake Winnebago</option>
+                </select>
+
+                <label for="day">Visit date</label>
+                <input type="date" id="day" name="day" required>
+
+                <label for="budget">Budget in dollars</label>
+                <input type="number" id="budget" name="budget" min="0" step="0.01" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Packing list</legend>
+                <label for="items">Items to pack</label>
+                <input type="text" id="items" name="items" required>
+
+                <input type="checkbox" id="reminder" name="reminder">
+                <label for="reminder">Remind me to bring dry gloves (optional)</label>
+            </fieldset>
+            <button class="button" type="submit">Submit</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">Hardwater Wisconsin</div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,277 @@
+:root {
+    --paper: #f2f9fd;
+    --ink: #1a3042;
+    --primary: #093452;
+    --accent: #9d3211;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: auto;
+}
+
+main {
+    padding: 2.5rem 0;
+}
+
+h1, h2, h3, h4, h5, h6, .brand {
+    font-family: Georgia, serif;
+    color: var(--primary);
+    line-height: 1.1;
+    margin: 0 0 0.6rem;
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2rem; margin-top: 2rem; }
+h3 { font-size: 1.6rem; }
+h4 { font-size: 1.4rem; }
+h5 { font-size: 1.25rem; }
+h6 { font-size: 1.125rem; }
+
+p {
+    max-width: 65ch;
+    margin: 0 0 1rem;
+}
+
+a, .label {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.label {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12rem;
+}
+
+/* Keyboard navigation */
+*:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 1rem;
+    top: 1rem;
+    background: var(--paper);
+    padding: 0.5rem;
+}
+
+header {
+    border-bottom: 2px solid var(--primary);
+}
+
+header .container, nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header .container {
+    justify-content: space-between;
+    padding: 1.25rem 0;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+nav a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    color: var(--accent);
+}
+
+.button {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--paper);
+    padding: 0.65rem 1.25rem;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: var(--accent);
+}
+
+footer {
+    background: var(--primary);
+    color: var(--paper);
+    padding: 1rem 0;
+    font-size: 1rem;
+}
+
+/* Text and photo layout */
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+th, td {
+    text-align: left;
+    border: 1px solid var(--primary);
+    padding: 0.75rem;
+}
+
+th {
+    color: var(--paper);
+    background: var(--primary);
+}
+
+form {
+    max-width: 540px;
+}
+
+fieldset {
+    min-width: 0;
+    border: 2px solid var(--primary);
+    margin: 0 0 1rem;
+    padding: 1rem;
+}
+
+legend {
+    font-weight: bold;
+}
+
+input, select {
+    font: inherit;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--primary);
+    padding: 0.4rem;
+}
+
+input[type="text"], input[type="date"], input[type="number"], select {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+input[type="checkbox"] {
+    accent-color: var(--primary);
+}
+
+/* A wide photo with a short introduction underneath. */
+h1, h2, .brand {
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-weight: bold;
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.04em;
+}
+
+h1 + img {
+    height: 350px;
+    border-radius: 0;
+    object-position: center 42%;
+}
+
+.band {
+    background: var(--primary);
+    color: var(--paper);
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.band p {
+    margin: 0;
+    max-width: 56ch;
+}
+
+.band .button {
+    background: var(--paper);
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.band .button:hover {
+    text-decoration: underline;
+}
+
+.band .button:focus-visible {
+    outline-color: var(--paper);
+}
+
+@media (max-width: 760px) {
+    .split {
+        grid-template-columns: 1fr;
+    }
+
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.75rem; }
+
+    nav {
+        gap: 0.5rem 1rem;
+    }
+
+    img {
+        height: 240px;
+    }
+
+    th, td {
+        font-size: 1rem;
+        padding: 0.35rem;
+    }
+    h1 + img { height: 235px; }
+    .band { display: block; }
+    .band p { margin-bottom: 1rem; }
+}
